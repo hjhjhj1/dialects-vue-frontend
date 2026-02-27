@@ -39,6 +39,11 @@
           </a>
         </RouterLink>
       </nav>
+      <!-- 主题切换器 -->
+      <div class="navbar-actions">
+        <ThemeSwitcher />
+      </div>
+
       <div class="logo-container" style="color: #005fd3;border-radius: 30px" @click="goToAuthPage">
         <!-- 显示用户名或"登录" -->
         <span class="login-text">
@@ -237,6 +242,7 @@ import { menuConfig } from '@/config/menuConfig.js'
 import { MenuTabsConfig } from '@/config/TabsConfig.js'
 import { WEB_BASE } from '@/env-config.js'
 import { userStore, resultCache } from '@/utils/store.js'
+import ThemeSwitcher from '@/components/theme/ThemeSwitcher.vue'
 const route = useRoute()
 const router = useRouter()
 const isSidebarVisible = ref(false)  // 控制边栏显示
@@ -569,6 +575,14 @@ onBeforeUnmount(() => {
   align-items: center;
   display: flex;
   height: 10dvh; /* 使其撑满父容器的高度 */
+}
+
+/* 导航栏操作区（主题切换器等） */
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: 12px;
 }
 
 .navbar-item {
