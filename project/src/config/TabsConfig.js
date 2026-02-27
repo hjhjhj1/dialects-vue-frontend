@@ -138,6 +138,18 @@ export const MenuTabsConfig = [
     showLabelOnlyWhenActive: true,        // 桌面端：只有选中时显示文字，未选中只显示图标
     cssClass: ''                     // 应用 'small' CSS class
   },
+  {
+    tab: 'setting',
+    label: '設置',
+    icon: '⚙️',
+    weight: 0.7,
+    weightIconOnly: 0.25,
+    fontSize: 1.2,
+    to: { path: '/menu', query: { tab: 'setting' } },
+    hideOnMobile: true,
+    showLabelOnlyWhenActive: true,
+    cssClass: ''
+  },
 ]
 
 /**

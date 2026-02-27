@@ -115,6 +115,7 @@ const MenuTitleMap = {
     villages:'方音圖鑑 - 自然村',
     source:'方音圖鑑 - 資料來源',
     privacy:'方音圖鑑 - 隱私',
+    setting:'方音圖鑑 - 設置',
 };
 const ExploreTitleMap = {
     ycVillages: '方音圖鑑 - 陽春自然村',
