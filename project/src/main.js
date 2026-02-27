@@ -10,6 +10,11 @@ import './style.css'
 // 🍎 导入全局消息系统（会自动挂载到 window）
 import './utils/message.js'
 
+// 🎨 导入并初始化主题系统
+import { initTheme, watchSystemThemeChange } from './utils/theme.js'
+initTheme()
+watchSystemThemeChange()
+
 // 1. 導入你的組件
 import PanelManager from "./components/result/PanelManager.vue"
 
