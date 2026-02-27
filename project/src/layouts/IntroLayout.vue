@@ -35,7 +35,7 @@ const goBack = () => {
 .container {
   max-width: 700px;
   margin: 0 auto;
-  background: #f5f8ff;
+  background: var(--bg-body);
   border-radius: 16px;
   min-height: 100vh;
   font-family: -apple-system, BlinkMacSystemFont, sans-serif;
@@ -62,14 +62,14 @@ const goBack = () => {
   position: fixed;
   right: 18px;
   bottom: 18px;
-  background: #007aff;
-  color: white;
+  background: var(--color-primary);
+  color: var(--text-white);
   font-size: 1.6rem;
   border: none;
   border-radius: 50%;
   width: 52px;
   height: 52px;
-  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+  box-shadow: 0 4px 12px var(--color-primary-shadow);
   cursor: pointer;
   transition: background 0.3s, transform 0.2s;
   z-index: 9999;
@@ -81,7 +81,7 @@ const goBack = () => {
 }
 
 .floating-login-button:hover {
-  background: #005fcc;
+  background: var(--color-primary-hover);
   transform: scale(1.08);
 }
 
@@ -98,14 +98,14 @@ const goBack = () => {
   position: fixed;
   left: 18px;
   bottom: 18px;
-  background: darkgoldenrod;
-  color: white;
+  background: var(--color-warning);
+  color: var(--text-white);
   font-size: 2rem;
   border: none;
   border-radius: 50%;
   width: 52px;
   height: 52px;
-  box-shadow: 0 4px 12px rgba(255, 59, 48, 0.3);
+  box-shadow: 0 4px 12px rgba(255, 193, 7, 0.3);
   cursor: pointer;
   transition: background 0.3s, transform 0.2s;
   z-index: 9999;

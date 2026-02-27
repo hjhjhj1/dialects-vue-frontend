@@ -379,7 +379,7 @@ onMounted(() => {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  color: #1d1d1f;
+  color: var(--text-primary);
 }
 
 /* Header Section */
@@ -393,12 +393,12 @@ onMounted(() => {
   margin: 0 0 8px 0;
   font-size: 26px;
   font-weight: 700;
-  color: #1d1d1f;
+  color: var(--text-primary);
 }
 
 .subtitle {
   margin: 3px;
-  color: #6e6e73;
+  color: var(--text-muted);
   font-size: 14px;
 }
 
@@ -450,11 +450,11 @@ onMounted(() => {
 
 .initial-state p {
   font-size: 16px;
-  color: #6e6e73;
+  color: var(--text-muted);
 }
 
 .error-state {
-  color: #d32f2f;
+  color: var(--color-danger);
 }
 
 .error-icon {
@@ -462,7 +462,7 @@ onMounted(() => {
 }
 
 .error-message {
-  color: #d32f2f !important;
+  color: var(--color-danger) !important;
   margin: 0;
 }
 
@@ -471,7 +471,7 @@ onMounted(() => {
   width: 48px;
   height: 48px;
   border: 4px solid rgba(0, 122, 255, 0.1);
-  border-top-color: #007AFF;
+  border-top-color: var(--color-primary);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }
@@ -526,7 +526,7 @@ onMounted(() => {
   margin: 0;
   font-size: 20px;
   font-weight: 600;
-  color: #1d1d1f;
+  color: var(--text-primary);
 }
 
 /* Load Button */
@@ -534,7 +534,7 @@ onMounted(() => {
   padding: 8px 16px;
   border: none;
   border-radius: 12px;
-  background: linear-gradient(135deg, #007AFF 0%, #0051D5 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   color: white;
   font-size: 14px;
   font-weight: 500;
@@ -558,7 +558,7 @@ onMounted(() => {
   padding: 6px 12px;
   border-radius: 10px;
   background: rgba(52, 199, 89, 0.15);
-  color: #34c759;
+  color: var(--color-success);
   font-size: 13px;
   font-weight: 600;
   display: flex;
@@ -574,7 +574,7 @@ onMounted(() => {
   padding: 16px;
   background: rgba(0, 122, 255, 0.05);
   border-radius: 12px;
-  color: #007AFF;
+  color: var(--color-primary);
   font-size: 14px;
 }
 
@@ -588,7 +588,7 @@ onMounted(() => {
 
 .error-text {
   margin: 0 0 12px 0;
-  color: #d32f2f;
+  color: var(--color-danger);
   font-size: 14px;
 }
 
@@ -598,7 +598,7 @@ onMounted(() => {
   border: none;
   border-radius: 12px;
   background: rgba(142, 142, 147, 0.2);
-  color: #1d1d1f;
+  color: var(--text-primary);
   font-size: 15px;
   font-weight: 500;
   cursor: pointer;
@@ -614,7 +614,7 @@ onMounted(() => {
   border: none;
   border-radius: 8px;
   background: rgba(142, 142, 147, 0.2);
-  color: #1d1d1f;
+  color: var(--text-primary);
   font-size: 13px;
   font-weight: 500;
   cursor: pointer;
@@ -636,7 +636,7 @@ onMounted(() => {
 .empty-state {
   text-align: center;
   padding: 24px 0;
-  color: #8e8e93;
+  color: var(--text-secondary);
   font-size: 14px;
 }
 
@@ -697,7 +697,7 @@ onMounted(() => {
   border-radius: 25px;
   border: 3px solid rgba(255, 255, 255, 0.4);
   background: linear-gradient(145deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
-  color: #005fd3;
+  color: var(--color-primary-hover);
   font-weight: 1000;
   font-size: 1rem;
   cursor: pointer;

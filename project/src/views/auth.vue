@@ -497,7 +497,7 @@ watch(mode, () => {
   width: 50px;
   height: 50px;
   border: 4px solid rgba(0, 122, 255, 0.2);
-  border-top-color: #007aff;
+  border-top-color: var(--color-primary);
   border-radius: 50%;
   animation: spin 0.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
   margin: 0 auto 20px;
@@ -506,7 +506,7 @@ watch(mode, () => {
 }
 
 .loading-text {
-  color: #1c1c1e;
+  color: var(--text-primary);
   font-size: 16px;
   font-weight: 500;
   margin: 0;

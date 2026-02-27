@@ -1200,12 +1200,12 @@ export default {
   font-size: 14px;
   background: transparent;
   width: 80px;
-  color: #333;
+  color: var(--text-primary);
   text-align: center;
 }
 
 .dropdown-input::placeholder {
-  color: #6a6a6a;
+  color: var(--text-muted);
   font-size: 12px;
   text-align: center;
 }

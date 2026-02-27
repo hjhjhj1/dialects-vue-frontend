@@ -159,7 +159,7 @@ const goToGDVillages = () => {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  color: #1d1d1f;
+  color: var(--text-primary);
 }
 @media (max-aspect-ratio: 1/1){
   .glass-container{
@@ -177,7 +177,8 @@ const goToGDVillages = () => {
 
 .header-section p{
   margin: 0 0 12px 0;
-  color: dimgrey;
+  color: dimgray;
+  color: var(--text-secondary);
   font-size: 14px;
 }
 
@@ -224,7 +225,7 @@ const goToGDVillages = () => {
 .empty-state {
   text-align: center;
   padding: 40px 0;
-  color: #888;
+  color: var(--text-muted);
 }
 
 .custom-scrollbar::-webkit-scrollbar {
@@ -246,7 +247,7 @@ const goToGDVillages = () => {
   border-radius: 25px;
   border: 3px solid rgba(255, 255, 255, 0.4);
   background: linear-gradient(145deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
-  color: #005fd3;
+  color: var(--color-primary-hover);
   font-weight: 1000;
   font-size: 1rem;
   cursor: pointer;
