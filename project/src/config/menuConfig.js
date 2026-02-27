@@ -215,7 +215,33 @@ export const menuConfig = {
     label: '關於網站',
     icon: '🌐️',
     path: '/menu?tab=about&sub=intro',
-    children: null
+    children:[
+      {
+        label: '簡介',
+        icon: 'ℹ️',
+        path: '/menu?tab=about&sub=intro'
+      },
+      {
+        label: '設置',
+        icon: '⚙️',
+        path: '/menu?tab=setting'
+      },
+      {
+        label: '感悟',
+        icon: '🙏',
+        path: '/menu?tab=about&sub=reflection'
+      },
+      {
+        label: '提出建議',
+        icon: '💬',
+        path: '/menu?tab=about&sub=suggestion'
+      },
+      {
+        label: '喜歡作者',
+        icon: '❤️',
+        path: '/menu?tab=about&sub=like'
+      }
+    ]
   },
   'about_ontop': {
     label: '關於網站',
