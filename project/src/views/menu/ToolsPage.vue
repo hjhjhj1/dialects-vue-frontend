@@ -72,7 +72,7 @@ const handlePraatTables = () => {
   margin: 0 0 40px 0;
   font-size: 28px;
   font-weight: 700;
-  color: #0b2540;
+  color: var(--text-primary);
   text-align: center;
 }
 
@@ -85,12 +85,12 @@ const handlePraatTables = () => {
 
 .tool-btn {
   padding: 24px 16px;
-  border: 2px solid rgba(255, 255, 255, 0.4);
+  border: 2px solid var(--glass-border);
   border-radius: 20px;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.15));
+  background: var(--glass-gradient);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+  box-shadow: var(--shadow-sm);
   cursor: pointer;
   transition: all 0.3s ease;
   display: flex;
@@ -102,9 +102,9 @@ const handlePraatTables = () => {
 
 .tool-btn:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15), 0 4px 8px rgba(0, 0, 0, 0.08);
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.3));
-  border-color: rgba(0, 122, 255, 0.3);
+  box-shadow: var(--shadow-md);
+  background: var(--glass-gradient-hover);
+  border-color: var(--glass-border-active);
 }
 
 .tool-btn:active {
@@ -119,12 +119,12 @@ const handlePraatTables = () => {
 .tool-name {
   font-size: 20px;
   font-weight: 700;
-  color: #005fd3;
+  color: var(--color-primary);
 }
 
 .tool-desc {
   font-size: 13px;
-  color: #666;
+  color: var(--text-muted);
   line-height: 1.4;
 }
 

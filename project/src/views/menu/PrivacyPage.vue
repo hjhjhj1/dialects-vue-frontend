@@ -230,10 +230,10 @@ const toggleLang = () => {
 }
 
 .glass-container {
-  background: rgba(255, 255, 255, 0.95);
+  background: var(--bg-card);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--glass-border);
 }
 
 .header {
@@ -242,15 +242,15 @@ const toggleLang = () => {
   align-items: center;
   margin-bottom: 30px;
   padding-bottom: 20px;
-  border-bottom: 2px solid rgba(0, 122, 255, 0.2);
+  border-bottom: 2px solid var(--glass-border-active);
 }
 
 .title {
   margin: 0;
   font-size: 32px;
   font-weight: 700;
-  color: #1d1d1f;
-  background: linear-gradient(135deg, #007aff, #5856d6);
+  color: var(--text-primary);
+  background: var(--color-primary);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -259,9 +259,9 @@ const toggleLang = () => {
 .lang-toggle {
   padding: 8px 20px;
   border-radius: 20px;
-  border: 2px solid #007aff;
-  background: white;
-  color: #007aff;
+  border: 2px solid var(--color-primary);
+  background: var(--bg-card);
+  color: var(--color-primary);
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
@@ -269,8 +269,8 @@ const toggleLang = () => {
 }
 
 .lang-toggle:hover {
-  background: #007aff;
-  color: white;
+  background: var(--color-primary);
+  color: var(--text-inverse);
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
 }
@@ -297,16 +297,16 @@ const toggleLang = () => {
 .section h2 {
   font-size: 24px;
   font-weight: 700;
-  color: #1d1d1f;
+  color: var(--text-primary);
   margin-bottom: 20px;
   padding-bottom: 10px;
-  border-bottom: 2px solid rgba(0, 122, 255, 0.15);
+  border-bottom: 2px solid var(--glass-border-active);
 }
 
 .section h3 {
   font-size: 18px;
   font-weight: 600;
-  color: #333;
+  color: var(--text-primary);
   margin-top: 24px;
   margin-bottom: 12px;
 }
@@ -314,7 +314,7 @@ const toggleLang = () => {
 .section p {
   font-size: 15px;
   line-height: 1.8;
-  color: #333;
+  color: var(--text-primary);
 }
 
 .section ul {
@@ -325,13 +325,13 @@ const toggleLang = () => {
 .section li {
   font-size: 15px;
   line-height: 1.8;
-  color: #333;
+  color: var(--text-primary);
   margin-bottom: 8px;
 }
 
 .citation-box {
-  background: linear-gradient(135deg, rgba(0, 122, 255, 0.05), rgba(88, 86, 214, 0.05));
-  border-left: 4px solid #007aff;
+  background: var(--glass-light);
+  border-left: 4px solid var(--color-primary);
   padding: 20px;
   border-radius: 12px;
   margin: 20px 0;
@@ -345,14 +345,14 @@ const toggleLang = () => {
 .citation-text {
   font-size: 16px;
   font-weight: 500;
-  color: #1d1d1f;
+  color: var(--text-primary);
   margin: 0;
   flex: 1;
   font-style: italic;
 }
 
 .citation-text a {
-  color: #007aff;
+  color: var(--color-primary);
   text-decoration: none;
 }
 
@@ -364,8 +364,8 @@ const toggleLang = () => {
   padding: 10px 20px;
   border-radius: 8px;
   border: none;
-  background: linear-gradient(135deg, #007aff, #0051d5);
-  color: white;
+  background: var(--color-primary);
+  color: var(--text-inverse);
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
@@ -380,10 +380,10 @@ const toggleLang = () => {
 
 .note {
   font-size: 14px;
-  color: #666;
+  color: var(--text-muted);
   font-style: italic;
   padding: 12px;
-  background: rgba(0, 122, 255, 0.03);
+  background: var(--glass-light);
   border-radius: 8px;
   margin-top: 12px;
 }
@@ -392,7 +392,7 @@ const toggleLang = () => {
   margin-top: 24px;
   padding: 16px;
   background: rgba(255, 204, 0, 0.1);
-  border-left: 4px solid #ffcc00;
+  border-left: 4px solid var(--color-warning);
   border-radius: 8px;
   font-size: 14px;
 }

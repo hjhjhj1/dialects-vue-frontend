@@ -643,20 +643,20 @@ onMounted(async () => {
 .loading-container {
   text-align: center;
   padding: 60px 20px;
-  background: rgba(255, 255, 255, 0.7);
+  background: var(--bg-card);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   border-radius: 20px;
   border: 1px solid rgba(255, 255, 255, 0.3);
-  box-shadow: 0 8px 32px rgba(0, 122, 255, 0.1),
+  box-shadow: var(--shadow-md),
               inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 
 .loading-container .spinner {
   width: 50px;
   height: 50px;
-  border: 4px solid rgba(0, 122, 255, 0.2);
-  border-top-color: #007aff;
+  border: 4px solid var(--color-primary-light3);
+  border-top-color: var(--color-primary);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
   margin: 0 auto 20px;
@@ -667,7 +667,7 @@ onMounted(async () => {
 }
 
 .loading-container p {
-  color: #007aff;
+  color: var(--color-primary);
   font-size: 18px;
   font-weight: 600;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
@@ -677,17 +677,17 @@ onMounted(async () => {
 .access-denied {
   text-align: center;
   padding: 60px 20px;
-  background: rgba(255, 243, 205, 0.8);
+  background: var(--color-warning-light);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   border-radius: 20px;
-  border: 1px solid rgba(255, 193, 7, 0.3);
-  box-shadow: 0 8px 32px rgba(255, 193, 7, 0.2),
+  border: 1px solid var(--color-warning-light3);
+  box-shadow: 0 8px 32px var(--color-warning-light),
               inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 
 .access-denied h2 {
-  color: #856404;
+  color: var(--color-warning);
   margin-bottom: 10px;
   font-weight: 700;
 }
@@ -695,20 +695,20 @@ onMounted(async () => {
 .access-denied button {
   margin: 20px auto 0;
   padding: 12px 24px;
-  background: linear-gradient(135deg, #007aff 0%, #0056b3 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   color: white;
   border: none;
   border-radius: 12px;
   cursor: pointer;
   font-weight: 600;
-  box-shadow: 0 4px 16px rgba(0, 122, 255, 0.3);
+  box-shadow: var(--shadow-sm);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   display: block;
 }
 
 .access-denied button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 122, 255, 0.4);
+  box-shadow: var(--shadow-md);
 }
 
 /* 折叠工具栏 - 液态玻璃风格 */
@@ -720,13 +720,13 @@ onMounted(async () => {
   padding: 12px 24px;
   margin-bottom: 16px;
   border: 1px solid rgba(255, 255, 255, 0.3);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08),
+  box-shadow: var(--shadow-sm),
               inset 0 1px 0 rgba(255, 255, 255, 0.5);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .collapsed-toolbar:hover {
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12),
+  box-shadow: var(--shadow-md),
               inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 
@@ -738,7 +738,7 @@ onMounted(async () => {
 
 .toolbar-content h3 {
   margin: 0;
-  background: linear-gradient(135deg, #007aff 0%, #0056b3 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -748,21 +748,21 @@ onMounted(async () => {
 
 .btn-toggle {
   padding: 10px 20px;
-  background: linear-gradient(135deg, #007aff 0%, #0056b3 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   color: white;
   border: none;
   border-radius: 12px;
   cursor: pointer;
   font-size: 14px;
   font-weight: 600;
-  box-shadow: 0 4px 16px rgba(0, 122, 255, 0.3);
+  box-shadow: var(--shadow-sm);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   white-space: nowrap;
 }
 
 .btn-toggle:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 122, 255, 0.4);
+  box-shadow: var(--shadow-md);
 }
 
 .btn-toggle:active {
@@ -796,14 +796,14 @@ onMounted(async () => {
 
 .btn-action-small {
   padding: 10px 20px;
-  background: linear-gradient(135deg, #007aff 0%, #0056b3 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   color: white;
   border: none;
   border-radius: 12px;
   cursor: pointer;
   font-size: 14px;
   font-weight: 600;
-  box-shadow: 0 4px 16px rgba(0, 122, 255, 0.3);
+  box-shadow: var(--shadow-sm);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
   overflow: hidden;
@@ -826,7 +826,7 @@ onMounted(async () => {
 
 .btn-action-small:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 122, 255, 0.4);
+  box-shadow: var(--shadow-md);
 }
 
 .btn-action-small:active {
@@ -834,16 +834,16 @@ onMounted(async () => {
 }
 
 .btn-action-small.danger {
-  background: linear-gradient(135deg, #ff3b30 0%, #c82333 100%);
-  box-shadow: 0 4px 16px rgba(220, 53, 69, 0.3);
+  background: linear-gradient(135deg, var(--color-danger) 0%, var(--color-danger-hover) 100%);
+  box-shadow: var(--shadow-sm);
 }
 
 .btn-action-small.danger:hover {
-  box-shadow: 0 6px 20px rgba(220, 53, 69, 0.4);
+  box-shadow: var(--shadow-md);
 }
 
 .admin-panel h2 {
-  background: linear-gradient(135deg, #1c1c1e 0%, #007aff 100%);
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--color-primary) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -863,13 +863,13 @@ onMounted(async () => {
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   border-radius: 16px;
   border: 1px solid rgba(255, 255, 255, 0.3);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08),
+  box-shadow: var(--shadow-sm),
               inset 0 1px 0 rgba(255, 255, 255, 0.5);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .config-section:hover {
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12),
+  box-shadow: var(--shadow-md),
               inset 0 1px 0 rgba(255, 255, 255, 0.5);
   transform: translateY(-2px);
 }
@@ -877,7 +877,7 @@ onMounted(async () => {
 .config-section h3 {
   margin-top: 0;
   margin-bottom: 16px;
-  background: linear-gradient(135deg, #1c1c1e 0%, #007aff 100%);
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--color-primary) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -889,7 +889,7 @@ onMounted(async () => {
   display: block;
   margin-top: 5px;
   font-weight: 600;
-  color: #1c1c1e;
+  color: var(--text-primary);
   font-size: 15px;
 }
 
@@ -905,26 +905,26 @@ onMounted(async () => {
   min-width: 250px;
   max-width: 350px;
   padding: 12px 16px;
-  border: 1px solid rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--border-color);
   border-radius: 12px;
   font-size: 15px;
-  background: rgba(255, 255, 255, 0.9);
+  background: var(--bg-card);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  box-shadow: var(--shadow-sm2);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   cursor: pointer;
 }
 
 .config-section select:hover {
-  border-color: #007aff;
-  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.15);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-sm2);
 }
 
 .config-section select:focus {
   outline: none;
-  border-color: #007aff;
-  box-shadow: 0 0 0 4px rgba(0, 122, 255, 0.1);
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px var(--color-primary-light3);
 }
 
 .custom-input {
@@ -932,20 +932,20 @@ onMounted(async () => {
   min-width: 250px;
   max-width: 350px;
   padding: 12px 16px;
-  border: 2px solid #007aff;
+  border: 2px solid var(--color-primary);
   border-radius: 12px;
   font-size: 15px;
-  background: rgba(255, 255, 255, 0.95);
+  background: var(--bg-card);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  box-shadow: 0 4px 16px rgba(0, 122, 255, 0.2);
+  box-shadow: var(--shadow-sm);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .custom-input:focus {
   outline: none;
-  border-color: #0056b3;
-  box-shadow: 0 0 0 4px rgba(0, 122, 255, 0.15);
+  border-color: var(--color-primary-hover);
+  box-shadow: 0 0 0 4px var(--color-primary-light);
   transform: translateY(-2px);
 }
 
@@ -960,20 +960,20 @@ onMounted(async () => {
 
 .btn-preset {
   padding: 10px 20px;
-  background: linear-gradient(135deg, #34c759 0%, #28a745 100%);
+  background: linear-gradient(135deg, var(--color-success) 0%, var(--color-success-hover) 100%);
   color: white;
   border: none;
   border-radius: 12px;
   cursor: pointer;
   font-size: 14px;
   font-weight: 600;
-  box-shadow: 0 4px 16px rgba(52, 199, 89, 0.3);
+  box-shadow: var(--shadow-sm);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .btn-preset:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(52, 199, 89, 0.4);
+  box-shadow: var(--shadow-md);
 }
 
 .btn-preset:active {
@@ -987,10 +987,10 @@ onMounted(async () => {
   overflow-y: auto;
   border-radius: 12px;
   margin-top: 16px;
-  background: rgba(255, 255, 255, 0.5);
+  background: var(--bg-card);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.05);
+  box-shadow: inset 0 2px 8px var(--shadow-color);
 }
 
 .table-wrapper::-webkit-scrollbar {
@@ -999,12 +999,12 @@ onMounted(async () => {
 }
 
 .table-wrapper::-webkit-scrollbar-track {
-  background: rgba(0, 0, 0, 0.05);
+  background: var(--bg-hover);
   border-radius: 4px;
 }
 
 .table-wrapper::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, #007aff 0%, #0056b3 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   border-radius: 4px;
 }
 
@@ -1023,13 +1023,13 @@ onMounted(async () => {
 .column-config-table th,
 .column-config-table td {
   padding: 12px 16px;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid var(--border-color);
   text-align: left;
   white-space: nowrap;
 }
 
 .column-config-table th {
-  background: linear-gradient(135deg, #007aff 0%, #0056b3 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   color: white;
   font-weight: 600;
   position: sticky;
@@ -1047,47 +1047,47 @@ onMounted(async () => {
 }
 
 .column-config-table tbody tr {
-  background: rgba(255, 255, 255, 0.8);
+  background: var(--bg-card);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .column-config-table tbody tr:hover {
-  background: rgba(0, 122, 255, 0.08);
+  background: var(--color-primary-light3);
 }
 
 .column-config-table input[type="checkbox"] {
   cursor: pointer;
   width: 18px;
   height: 18px;
-  accent-color: #007aff;
+  accent-color: var(--color-primary);
 }
 
 .width-input {
   width: 80%;
   padding: 6px 12px;
-  border: 1px solid rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--border-color);
   border-radius: 8px;
   font-size: 14px;
-  background: rgba(255, 255, 255, 0.9);
+  background: var(--bg-card);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .width-input:focus {
   outline: none;
-  border-color: #007aff;
-  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.1);
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light3);
 }
 
 /* 筛选配置 - 液态玻璃 */
 .filter-config {
   margin-top: 20px;
   padding: 20px;
-  background: rgba(233, 236, 239, 0.6);
+  background: var(--bg-card);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   border-radius: 12px;
   border: 1px solid rgba(255, 255, 255, 0.3);
-  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.05);
+  box-shadow: inset 0 2px 8px var(--shadow-color);
 }
 
 .filter-header {
@@ -1101,12 +1101,12 @@ onMounted(async () => {
 }
 
 .filter-header:hover h4 {
-  color: #007aff;
+  color: var(--color-primary);
 }
 
 .filter-config h4 {
   margin: 0;
-  color: #495057;
+  color: var(--text-secondary);
   font-size: 17px;
   font-weight: 700;
   transition: color 0.3s;
@@ -1114,20 +1114,20 @@ onMounted(async () => {
 
 .btn-toggle-filter {
   padding: 6px 12px;
-  background: linear-gradient(135deg, #007aff 0%, #0056b3 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   color: white;
   border: none;
   border-radius: 8px;
   cursor: pointer;
   font-size: 13px;
   font-weight: 600;
-  box-shadow: 0 2px 8px rgba(0, 122, 255, 0.3);
+  box-shadow: var(--shadow-sm2);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .btn-toggle-filter:hover {
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.4);
+  box-shadow: var(--shadow-sm);
 }
 
 .filter-grid {
@@ -1147,17 +1147,17 @@ onMounted(async () => {
   min-width: 60px;
   font-weight: 600;
   font-size: 14px;
-  color: #1c1c1e;
+  color: var(--text-primary);
   margin: 0;
 }
 
 .filter-item input {
   width: 100%;
   padding: 8px 12px;
-  border: 1px solid rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--border-color);
   border-radius: 8px;
   font-size: 14px;
-  background: rgba(255, 255, 255, 0.9);
+  background: var(--bg-card);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -1165,22 +1165,22 @@ onMounted(async () => {
 
 .filter-item input:focus {
   outline: none;
-  border-color: #007aff;
-  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.1);
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light3);
 }
 
 /* 显示表格按钮 - 超大主操作按钮 */
 .btn-show {
   margin: 24px auto 0;
   padding: 16px 40px;
-  background: linear-gradient(135deg, #007aff 0%, #0056b3 100%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
   color: white;
   border: none;
   border-radius: 16px;
   cursor: pointer;
   font-size: 18px;
   font-weight: 700;
-  box-shadow: 0 8px 32px rgba(0, 122, 255, 0.4);
+  box-shadow: var(--shadow-md);
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
   overflow: hidden;
@@ -1204,7 +1204,7 @@ onMounted(async () => {
 
 .btn-show:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 48px rgba(0, 122, 255, 0.5);
+  box-shadow: var(--shadow-lg);
 }
 
 .btn-show:active {
@@ -1269,7 +1269,7 @@ onMounted(async () => {
   }
 
   .column-config-table tbody tr:hover {
-    background: rgba(0, 122, 255, 0.2);
+    background: var(--color-primary-light);
   }
 }
 </style>

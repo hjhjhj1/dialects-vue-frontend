@@ -252,11 +252,11 @@ const changeTab = (tabName) => {
 .page2 {
   padding: 1dvw 8dvw;
   font-size: 18px;
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--glass-light);
   border-radius: 12px;
   backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
   max-width: 500px;
   justify-content: center;
   display: flex;
@@ -276,16 +276,16 @@ const changeTab = (tabName) => {
   margin-bottom: 0.5rem;
 }
 p {
-  font-family: 'Arial', sans-serif; /* 使用清晰的字體 */
-  line-height: 1.6; /* 行高，讓文本更通透 */
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
   font-size: 16px;
-  color: #333; /* 深色文字，更易讀 */
-  margin-bottom: 20px; /* 每個段落底部的間距 */
+  color: var(--text-primary);
+  margin-bottom: 20px;
 }
 
 strong {
   font-weight: bold;
-  color: #007aff; /* 強調文字的顏色 */
+  color: var(--color-primary);
 }
 
 em {
@@ -293,8 +293,8 @@ em {
 }
 
 p a {
-  color: #007aff; /* 超鏈接文字顏色 */
-  text-decoration: none; /* 去除下劃線 */
+  color: var(--color-primary);
+  text-decoration: none;
 }
 
 p a:hover {
@@ -308,9 +308,9 @@ p + p {
 
 /* 當提到的功能文本是超鏈接時（例如查中古、查音位）可以加入高亮背景 */
 p strong {
-  background-color: rgba(0, 122, 255, 0.1); /* 淺藍背景 */
-  padding: 2px 6px; /* 給強調文字增加內邊距 */
-  border-radius: 4px; /* 圓角 */
+  background-color: var(--bg-primary-light);
+  padding: 2px 6px;
+  border-radius: 4px;
 }
 
 /* 添加 Emoji 樣式 */
@@ -320,11 +320,11 @@ p em.emoji {
 }
 /* 自定義列表樣式 */
 .customlist {
-  list-style-type: disc;  /* 點狀符號 */
-  margin-left: 20px;      /* 左側縮進 */
-  padding-left: 20px;     /* 內邊距調整 */
-  font-size: 16px;        /* 字體大小 */
-  color: #333;            /* 字體顏色 */
+  list-style-type: disc;
+  margin-left: 20px;
+  padding-left: 20px;
+  font-size: 16px;
+  color: var(--text-primary);
 }
 
 .customlist ol {
@@ -343,8 +343,8 @@ p em.emoji {
 }
 
 .customlist li a {
-  color: #007aff;      /* 連結文字顏色 */
-  text-decoration: none; /* 去除下劃線 */
+  color: var(--color-primary);
+  text-decoration: none;
 }
 
 .customlist li a:hover {
@@ -352,36 +352,38 @@ p em.emoji {
 }
 /* 整體文字樣式 */
 .thoughts p {
-  font-family: 'Georgia', serif; /* 優雅的襯線字體 */
-  line-height: 1.8; /* 增加行間距，使文本更易讀 */
-  font-size: 18px; /* 設置較大的字體 */
-  color: #333; /* 深灰色文字 */
-  max-width: 800px; /* 限制最大寬度，防止行太長 */
-  margin: 40px auto; /* 居中顯示 */
+  font-family: 'Georgia', serif;
+  line-height: 1.8;
+  font-size: 18px;
+  color: var(--text-primary);
+  max-width: 800px;
+  margin: 40px auto;
   padding: 20px;
-  border-radius: 8px; /* 圓角邊框 */
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* 輕微陰影效果 */
+  background: var(--bg-card);
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
   text-align:left;
 }
 /* 加強感悟部分的樣式，設置背景色和文字效果 */
 .thoughts em {
   font-weight: bold;
   text-decoration: underline;
-  color: #000000; /* 橙色文字強調 */
+  color: var(--text-dark);
 }
 
 
 /* 整體文字樣式 */
 .thoughts p {
-  font-family: 'Georgia', serif; /* 優雅的襯線字體 */
-  line-height: 1.8; /* 增加行間距，使文本更易讀 */
-  font-size: 18px; /* 設置較大的字體 */
-  color: #333; /* 深灰色文字 */
-  max-width: 800px; /* 限制最大寬度，防止行太長 */
-  margin: 40px auto; /* 居中顯示 */
+  font-family: 'Georgia', serif;
+  line-height: 1.8;
+  font-size: 18px;
+  color: var(--text-primary);
+  max-width: 800px;
+  margin: 40px auto;
   padding: 20px;
-  border-radius: 8px; /* 圓角邊框 */
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* 輕微陰影效果 */
+  background: var(--bg-card);
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
   text-align:left;
 }
 .cards-container {
@@ -399,24 +401,24 @@ p em.emoji {
   display: block;
   flex: 1 1 280px;
   max-width: 320px;
-  background-color: #ffffff; /* 主體白色 */
+  background-color: var(--bg-card);
   border-radius: 12px;
   padding: 1.1rem;
-  box-shadow: 0 2px 10px rgba(0, 122, 255, 0.08);
+  box-shadow: var(--shadow-sm);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   overflow: hidden;
   text-decoration: none;
   color: inherit;
   z-index: 0;
-  border: 2px solid transparent; /* 邊框起手設置 */
-  width: 100%; /* 确保容器宽度不超过父容器 */
-  box-sizing: border-box; /* 确保内边距不影响宽度计算 */
-  margin: 0 auto; /* 保证容器在父容器中居中 */
+  border: 2px solid transparent;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 auto;
 }
 
 .project-card:hover {
   transform: translateY(-6px) scale(1.01);
-  box-shadow: 0 0 12px rgba(63, 142, 255, 0.2);
+  box-shadow: 0 0 12px var(--bg-primary-light);
 }
 
 /* 呼吸邊框效果 */
@@ -428,7 +430,7 @@ p em.emoji {
   right: -2px;
   bottom: -2px;
   border-radius: 14px;
-  background: linear-gradient(45deg, #7ec8ff, #d0eaff, #7ec8ff);
+  background: linear-gradient(45deg, var(--color-primary-light), var(--color-primary-light3), var(--color-primary-light));
   background-size: 400% 400%;
   animation: breathing 6s ease infinite;
   z-index: -1;
@@ -452,7 +454,7 @@ p em.emoji {
   font-weight: bold;
   font-size: 1.2rem;
   margin-bottom: 0.5rem;
-  color: #3f8eff; /* 蘋果藍，清爽版 */
+  color: var(--color-primary);
 }
 
 .github-icon {
@@ -462,7 +464,7 @@ p em.emoji {
 }
 
 .project-card p {
-  color: #444;
+  color: var(--text-secondary);
   line-height: 1.6;
   margin: 0.5rem 0.5rem 0.2rem;
   font-size: 1rem;
@@ -478,37 +480,37 @@ p em.emoji {
 }
 
 .follow-button {
-  background-color: #3f8eff;
-  color: white;
+  background-color: var(--color-primary);
+  color: var(--text-on-primary);
   border: none;
   border-radius: 8px;
   padding: 0.4rem 0.9rem;
   font-size: 1.2rem;
   cursor: pointer;
   transition: background-color 0.3s ease, transform 0.2s ease;
-  box-shadow: 0 2px 5px rgba(63, 142, 255, 0.3);
+  box-shadow: 0 2px 5px var(--bg-primary-light);
 }
 
 .follow-button:hover {
-  background-color: #5fa4ff;
+  background-color: var(--color-primary-light);
   transform: scale(1.05);
 }
 
 .support-button {
   margin-top: 1rem;
-  background-color: #c52f27; /* Apple-style 紅 */
-  color: white;
+  background-color: var(--color-danger);
+  color: var(--text-on-danger);
   border: none;
   border-radius: 8px;
   padding: 0.5rem 1.1rem;
   font-size: 1rem;
   cursor: pointer;
-  box-shadow: 0 2px 6px rgba(255, 59, 48, 0.35);
+  box-shadow: 0 2px 6px rgba(197, 47, 39, 0.35);
   transition: all 0.2s ease;
 }
 
 .support-button:hover {
-  background-color: #ff615c;
+  background-color: var(--color-danger-light);
   transform: scale(1.05);
 }
 
@@ -517,7 +519,7 @@ p em.emoji {
   display: inline-block;
   margin-top: 0.5rem;
   font-size: 0.88rem;
-  color: #555;
+  color: var(--text-muted);
   line-height: 1.5;
   max-width: 500px;
 }
@@ -564,15 +566,15 @@ p em.emoji {
 
 /* 彈窗主體卡片 */
 .qr-modal-content {
-  background: #fff;
+  background: var(--bg-card);
   border-radius: 16px;
   padding: 2rem 1.5rem;
   width: 100%;
   max-width: 460px;
-  max-height: 90vh; /* ✅ 限高 */
-  overflow-y: auto; /* ✅ 超出可滾動 */
+  max-height: 90vh;
+  overflow-y: auto;
   position: relative;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  box-shadow: var(--shadow-md);
   text-align: center;
 }
 
@@ -581,14 +583,14 @@ p em.emoji {
 .qr-title {
   margin: 0;
   font-size: 1.5rem;
-  color: #ff3b30;
+  color: var(--color-danger);
 }
 
 /* 子標題 */
 .qr-subtitle {
   margin: 0.5rem 0 1.5rem;
   font-size: 1rem;
-  color: #666;
+  color: var(--text-secondary);
 }
 
 /* 二維碼排版區 */
@@ -608,11 +610,11 @@ p em.emoji {
 
 .qr-box img {
   width: 100%;
-  max-width: 300px;   /* ✅ 最大寬度，超過不放大 */
-  height: auto;       /* ✅ 高度自適應，保持比例 */
+  max-width: 300px;
+  height: auto;
   border-radius: 12px;
-  border: 1px solid #eee;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
   transition: transform 0.2s ease;
 }
 
@@ -630,12 +632,12 @@ p em.emoji {
   background: none;
   border: none;
   cursor: pointer;
-  color: #aaa;
+  color: var(--text-muted);
   transition: color 0.2s;
 }
 
 .qr-close-btn:hover {
-  color: #333;
+  color: var(--text-primary);
 }
 
 @keyframes fadeIn {
@@ -664,19 +666,19 @@ p em.emoji {
   margin: 0 auto;
   text-align: center;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-  color: #1f2937; /* 深灰黑 */
+  color: var(--text-primary);
   justify-content: center;
 }
 
 .suggestion-box p {
   font-size: 18px;
-  color: #6b7280; /* 淺灰 */
+  color: var(--text-secondary);
   margin: 8px 0;
 }
 
 .subtext {
   font-size: 15px;
-  color: #9ca3af;
+  color: var(--text-muted);
 }
 
 .card-links {
@@ -690,14 +692,14 @@ p em.emoji {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: linear-gradient(to bottom right, #b7cffa, #ffffff);
+  background: var(--glass-light);
   padding: 20px;
   border-radius: 16px;
   text-decoration: none;
-  color: black; /* 深藍，用於主內容 */
+  color: var(--text-primary);
   font-weight: 600;
   font-size: 18px;
-  box-shadow: 0 6px 12px rgba(0, 122, 255, 0.1);
+  box-shadow: var(--shadow-sm);
   transition: all 0.3s ease;
   border: 2px solid transparent;
   backdrop-filter: blur(4px);
@@ -709,14 +711,14 @@ p em.emoji {
 
 .card:hover {
   transform: scale(1.02) translateY(-2px);
-  box-shadow: 0 10px 20px rgba(0, 122, 255, 0.2);
-  border-color: #007aff;
-  background: linear-gradient(to bottom right, #a5c1f6, #ffffff);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+  background: var(--glass-medium);
 }
 
 .card span {
   font-size: 15px;
-  color: #003cff; /* Apple 藍 */
+  color: var(--color-primary);
   margin-top: 10px;
   text-decoration: underline;
   transition: color 0.3s ease;

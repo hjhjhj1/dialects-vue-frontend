@@ -7,11 +7,15 @@ import App from './App.vue'
 import router from './router'
 import './style.css'
 
+import { initTheme } from './composables/useTheme.js'
+initTheme()
+
 // 🍎 导入全局消息系统（会自动挂载到 window）
 import './utils/message.js'
 
 // 1. 導入你的組件
 import PanelManager from "./components/result/PanelManager.vue"
+import ThemeSwitcher from "./components/theme/ThemeSwitcher.vue"
 
 // 2. 建立 App 實例
 const app = createApp(App)
@@ -23,6 +27,7 @@ app.use(router)
 // 第一個參數是你在 Template 中使用的標籤名稱 (例如 <PanelManager />)
 // 第二個參數是導入的組件變數
 app.component('PanelManager', PanelManager)
+app.component('ThemeSwitcher', ThemeSwitcher)
 
 // 5. 掛載
 app.mount('#app')

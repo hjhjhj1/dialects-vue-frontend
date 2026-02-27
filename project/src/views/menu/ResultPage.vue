@@ -419,33 +419,33 @@ const handleClickOutside = (e) => {
   width: 40px;
   height: 40px;
   border: 4px solid rgba(255, 255, 255, 0.3);
-  border-top: 4px solid #007aff; /* Apple Blue */
+  border-top: 4px solid var(--color-primary);
   border-radius: 50%;
   animation: spin 1s linear infinite;
   margin-bottom: 15px;
-  box-shadow: 0 0 15px rgba(0, 122, 255, 0.2);
+  box-shadow: 0 0 15px var(--bg-primary-light);
 }
 
 .timer-text {
   font-size: 2em;
-  font-weight: 200; /* Apple style thin font */
+  font-weight: 200;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  color: #333;
+  color: var(--text-primary);
   margin-bottom: 5px;
-  font-variant-numeric: tabular-nums; /* 防止數字跳動 */
+  font-variant-numeric: tabular-nums;
 }
 
 .loading-text {
   font-size: 0.9em;
-  color: #666;
+  color: var(--text-secondary);
   font-weight: 500;
 }
 
 .warning-msg {
   margin-top: 15px;
   font-size: 0.85em;
-  color: #ff3b30; /* Apple Red */
-  background: rgba(255, 59, 48, 0.1);
+  color: var(--color-danger);
+  background: var(--bg-danger-light);
   padding: 10px;
   border-radius: 12px;
   line-height: 1.4;
@@ -454,7 +454,7 @@ const handleClickOutside = (e) => {
 
 .empty-state {
   text-align: center;
-  color: #999;
+  color: var(--text-muted);
   padding: 40px;
   font-size: 16px;
 }
@@ -493,7 +493,7 @@ const handleClickOutside = (e) => {
 }
 .empty-state {
   text-align: center;
-  color: #999;
+  color: var(--text-muted);
   padding: 40px;
   /* 增加 Flex 佈局讓內容垂直居中 */
   display: flex;
@@ -505,20 +505,20 @@ const handleClickOutside = (e) => {
 /* 🌟 新增：按鈕樣式 */
 .go-query-btn {
   padding: 10px 24px;
-  background-color: #007aff; /* Apple Blue */
-  color: white;
+  background-color: var(--color-primary);
+  color: var(--text-on-primary);
   border: none;
   border-radius: 20px;
   font-size: 15px;
   cursor: pointer;
   transition: all 0.2s ease;
-  box-shadow: 0 4px 6px rgba(0, 122, 255, 0.2);
+  box-shadow: 0 4px 6px var(--bg-primary-light);
 }
 
 .go-query-btn:hover {
-  background-color: #0062cc;
+  background-color: var(--color-primary-dark);
   transform: translateY(-1px);
-  box-shadow: 0 6px 8px rgba(0, 122, 255, 0.3);
+  box-shadow: 0 6px 8px var(--bg-primary-light);
 }
 
 .go-query-btn:active {

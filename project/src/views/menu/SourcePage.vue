@@ -74,7 +74,7 @@ const handleTotalUpdate = (total) => {
 
 .privacy-link {
   font-size: 14px;
-  color: #007aff;
+  color: var(--color-primary);
   cursor: pointer;
   text-decoration: none;
   transition: all 0.2s;
@@ -84,8 +84,8 @@ const handleTotalUpdate = (total) => {
 }
 
 .privacy-link:hover {
-  color: #0051d5;
-  background: rgba(0, 122, 255, 0.1);
+  color: var(--color-primary-dark);
+  background: var(--bg-primary-light);
   text-decoration: underline;
 }
 .header-row {
@@ -125,12 +125,12 @@ const handleTotalUpdate = (total) => {
 .coming-soon-message {
   font-size: 28px;
   font-weight: bold;
-  color: #ffffff;
+  color: var(--text-on-primary);
   text-align: center;
   padding: 30px 50px;
   border-radius: 12px;
-  background: rgba(0, 0, 0, 0.6);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  background: var(--glass-dark);
+  box-shadow: var(--shadow-md);
   transform: scale(0);
   animation: scaleIn 1s ease-out forwards, glowAnimation 1.5s infinite alternate;
 }

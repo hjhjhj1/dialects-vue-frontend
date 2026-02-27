@@ -110,10 +110,10 @@ function followClicked() {
   display: block;
   flex: 1 1 300px;
   max-width: 350px;
-  background-color: #ffffff; /* 主體白色 */
+  background-color: var(--bg-card);
   border-radius: 12px;
   padding: 1.1rem;
-  box-shadow: 0 2px 10px rgba(0, 122, 255, 0.08);
+  box-shadow: var(--shadow-sm);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   overflow: hidden;
   text-decoration: none;
@@ -124,7 +124,7 @@ function followClicked() {
 
 .project-card:hover {
   transform: translateY(-6px) scale(1.01);
-  box-shadow: 0 0 12px rgba(63, 142, 255, 0.2);
+  box-shadow: 0 0 12px var(--color-primary-light3);
 }
 
 /* 呼吸邊框效果 */
@@ -136,7 +136,7 @@ function followClicked() {
   right: -2px;
   bottom: -2px;
   border-radius: 14px;
-  background: linear-gradient(45deg, #7ec8ff, #d0eaff, #7ec8ff);
+  background: linear-gradient(45deg, var(--color-primary-light), var(--color-primary-light3), var(--color-primary-light));
   background-size: 400% 400%;
   animation: breathing 6s ease infinite;
   z-index: -1;
@@ -160,7 +160,7 @@ function followClicked() {
   font-weight: bold;
   font-size: 1.2rem;
   margin-bottom: 0.5rem;
-  color: #3f8eff; /* 蘋果藍，清爽版 */
+  color: var(--color-primary); /* 主題主色 */
 }
 
 .github-icon {
@@ -170,7 +170,7 @@ function followClicked() {
 }
 
 .project-card p {
-  color: #444;
+  color: var(--text-secondary);
   line-height: 1.6;
   margin: 0.5rem 0.5rem 0.2rem;
   font-size: 1rem;
@@ -186,7 +186,7 @@ function followClicked() {
 }
 
 .follow-button {
-  background-color: #3f8eff;
+  background-color: var(--color-primary);
   color: white;
   border: none;
   border-radius: 8px;
@@ -194,29 +194,29 @@ function followClicked() {
   font-size: 1.2rem;
   cursor: pointer;
   transition: background-color 0.3s ease, transform 0.2s ease;
-  box-shadow: 0 2px 5px rgba(63, 142, 255, 0.3);
+  box-shadow: var(--shadow-sm);
 }
 
 .follow-button:hover {
-  background-color: #5fa4ff;
+  background-color: var(--color-primary-light);
   transform: scale(1.05);
 }
 
 .support-button {
   margin-top: 1rem;
-  background-color: #c52f27; /* Apple-style 紅 */
+  background-color: var(--color-danger);
   color: white;
   border: none;
   border-radius: 8px;
   padding: 0.5rem 1.1rem;
   font-size: 1rem;
   cursor: pointer;
-  box-shadow: 0 2px 6px rgba(255, 59, 48, 0.35);
+  box-shadow: 0 2px 6px var(--color-danger-light3);
   transition: all 0.2s ease;
 }
 
 .support-button:hover {
-  background-color: #ff615c;
+  background-color: var(--color-danger-light);
   transform: scale(1.05);
 }
 
@@ -225,7 +225,7 @@ function followClicked() {
   display: inline-block;
   margin-top: 0.5rem;
   font-size: 0.88rem;
-  color: #555;
+  color: var(--text-muted);
   line-height: 1.5;
   max-width: 500px;
 }
@@ -259,7 +259,7 @@ function followClicked() {
   left: 0;
   width: 100vw;
   height: 100vh;
-  background: rgba(0, 0, 0, 0.5);
+  background: var(--overlay-bg);
   z-index: 9999;
   display: flex;
   align-items: center;
@@ -272,7 +272,7 @@ function followClicked() {
 
 /* 彈窗主體卡片 */
 .qr-modal-content {
-  background: #fff;
+  background: var(--bg-card);
   border-radius: 16px;
   padding: 2rem 1.5rem;
   width: 100%;
@@ -280,7 +280,7 @@ function followClicked() {
   max-height: 90vh; /* ✅ 限高 */
   overflow-y: auto; /* ✅ 超出可滾動 */
   position: relative;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  box-shadow: var(--shadow-lg);
   text-align: center;
 }
 
@@ -289,14 +289,14 @@ function followClicked() {
 .qr-title {
   margin: 0;
   font-size: 1.5rem;
-  color: #ff3b30;
+  color: var(--color-danger);
 }
 
 /* 子標題 */
 .qr-subtitle {
   margin: 0.5rem 0 1.5rem;
   font-size: 1rem;
-  color: #666;
+  color: var(--text-muted);
 }
 
 /* 二維碼排版區 */
@@ -319,8 +319,8 @@ function followClicked() {
   max-width: 300px;   /* ✅ 最大寬度，超過不放大 */
   height: auto;       /* ✅ 高度自適應，保持比例 */
   border-radius: 12px;
-  border: 1px solid #eee;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
   transition: transform 0.2s ease;
 }
 
@@ -338,12 +338,12 @@ function followClicked() {
   background: none;
   border: none;
   cursor: pointer;
-  color: #aaa;
+  color: var(--text-muted);
   transition: color 0.2s;
 }
 
 .qr-close-btn:hover {
-  color: #333;
+  color: var(--text-secondary);
 }
 
 @keyframes fadeIn {

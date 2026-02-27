@@ -24,10 +24,7 @@ import ExploreBar from '@/components/bar/ExploreBar.vue'
   min-height: 100dvh;
   padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right))
     max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
-  background:
-    radial-gradient(1200px 800px at 10% -10%, #dff1ff 0%, rgba(223,241,255,0) 60%),
-    radial-gradient(1000px 700px at 110% 10%, #cfe7ff 0%, rgba(207,231,255,0) 60%),
-    linear-gradient(180deg, #eaf5ff, #d7ecff);
+  background: var(--bg-body);
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -41,7 +38,7 @@ import ExploreBar from '@/components/bar/ExploreBar.vue'
   display: flex;
   justify-content: center;
   padding: 10px 6px;
-  color: #0b2540;
+  color: var(--text-primary);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   /* 桌面端：为 ExploreBar 留出空间 (7.5dvh + 一点间距) */
   padding-top: calc(7.5dvh - 15px);

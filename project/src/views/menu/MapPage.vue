@@ -52,7 +52,7 @@
             size="sm"
             placement="bottom"
             icon="?"
-            icon-color="#007aff"
+            icon-color="var(--color-primary)"
             style="margin-left: 5px;"
         />
 
@@ -327,14 +327,14 @@ watch(
   backdrop-filter: blur(10px);
   cursor: pointer;
   font-size: 14px;
-  color: #333;
+  color: var(--text-primary);
   transition: all 0.3s ease;
 }
 
 .feature-btn.active {
-  background: #34c759; /* 綠色表示激活 */
+  background: var(--color-success);
   color: white;
-  border-color: #34c759;
+  border-color: var(--color-success);
   box-shadow: 0 4px 12px rgba(52, 199, 89, 0.3);
 }
 

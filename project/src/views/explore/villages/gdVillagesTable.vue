@@ -50,7 +50,7 @@ const goToGDVillages = () => {
   border-radius: 25px;
   border: 3px solid rgba(255, 255, 255, 0.4);
   background: linear-gradient(145deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
-  color: #005fd3;
+  color: var(--color-primary-hover);
   font-weight: 1000;
   font-size: 1rem;
   cursor: pointer;

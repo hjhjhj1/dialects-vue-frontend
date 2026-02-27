@@ -32,19 +32,19 @@
   margin: 0 auto;
   text-align: center;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-  color: #1f2937; /* 深灰黑 */
+  color: var(--text-primary);
   justify-content: center;
 }
 
 .suggestion-box p {
   font-size: 18px;
-  color: #6b7280; /* 淺灰 */
+  color: var(--text-muted);
   margin: 8px 0;
 }
 
 .subtext {
   font-size: 15px;
-  color: #9ca3af;
+  color: var(--text-muted);
 }
 
 .card-links {
@@ -58,14 +58,14 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: linear-gradient(to bottom right, #b7cffa, #ffffff);
+  background: var(--glass-medium);
   padding: 20px;
   border-radius: 16px;
   text-decoration: none;
-  color: black; /* 深藍，用於主內容 */
+  color: var(--text-primary);
   font-weight: 600;
   font-size: 18px;
-  box-shadow: 0 6px 12px rgba(0, 122, 255, 0.1);
+  box-shadow: var(--shadow-sm);
   transition: all 0.3s ease;
   border: 2px solid transparent;
   backdrop-filter: blur(4px);
@@ -77,14 +77,14 @@
 
 .card:hover {
   transform: scale(1.02) translateY(-2px);
-  box-shadow: 0 10px 20px rgba(0, 122, 255, 0.2);
-  border-color: #007aff;
-  background: linear-gradient(to bottom right, #a5c1f6, #ffffff);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+  background: var(--glass-heavy);
 }
 
 .card span {
   font-size: 15px;
-  color: #003cff; /* Apple 藍 */
+  color: var(--color-primary);
   margin-top: 10px;
   text-decoration: underline;
   transition: color 0.3s ease;
